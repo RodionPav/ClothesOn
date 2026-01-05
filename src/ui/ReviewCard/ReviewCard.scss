@@ -1,0 +1,41 @@
+.review-card {
+  background: transparent;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 16px;
+  max-width: 420px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  margin: 8px 0;
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+
+  &__name {
+    font-weight: 700;
+    color: #333;
+  }
+
+  &__stars {
+    display: inline-flex;
+  }
+
+  .star {
+    font-size: 18px;
+    color: #f5c518;
+    margin-left: 2px;
+  }
+  .star.filled {
+    color: #f5c518;
+  }
+
+  &__text {
+    font-size: 14px;
+    color: #6b6b6b;
+    opacity: 0.7;
+    line-height: 1.5;
+  }
+}

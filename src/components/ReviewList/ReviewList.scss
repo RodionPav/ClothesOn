@@ -1,0 +1,9 @@
+.review-list {
+  padding: 24px 0;
+  &__track {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    width: 100%;
+  }
+}
