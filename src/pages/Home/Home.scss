@@ -33,16 +33,7 @@
         color: rgba(0, 0, 0, 0.5);
       }
       &__button {
-        width: 200px;
-        display: flex;
-        flex-direction: row;
-        justify-content: center;
-        align-items: center;
-        padding: 16px 54px;
-        gap: 12px;
-        background: #000000;
-        border-radius: 62px;
-        color: white;
+        max-width: 200px;
       }
     }
     &__img {

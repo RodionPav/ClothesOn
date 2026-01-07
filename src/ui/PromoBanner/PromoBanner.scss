@@ -1,0 +1,99 @@
+/* PromoBanner.scss */
+
+.promo-banner {
+  background-color: black;
+  color: #fff;
+  padding: 15px 30px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner__content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+
+  &-text {
+    max-width: 550px;
+    text-align: left;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    font-size: 40px;
+    color: #ffffff;
+  }
+
+  &-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+
+    input[type="email"] {
+      padding: 12px 14px;
+      border-radius: 20px;
+      border: none;
+      min-width: 240px;
+      outline: none;
+      color: rgba(0, 0, 0, 0.4);
+    }
+
+    button {
+      min-width: 240px;
+      &:focus {
+        outline: 2px solid rgba(255, 255, 255, 0.7);
+        outline-offset: 2px;
+      }
+    }
+
+    &-error {
+      color: #ffadad;
+      margin-top: 8px;
+      font-size: 0.92em;
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .banner-content {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .left-text {
+    order: 1;
+  }
+
+  .subscribe-form {
+    order: 2;
+    width: 100%;
+    justify-content: space-between;
+
+    input[type="email"] {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+
+    button {
+      white-space: nowrap;
+    }
+  }
+}
+
+@media (max-width: 900px) {
+  .promo-banner {
+    padding: 14px 18px;
+  }
+
+  .left-text {
+    font-size: 1.05rem;
+  }
+
+  .subscribe-form input[type="email"] {
+    min-width: 210px;
+  }
+}

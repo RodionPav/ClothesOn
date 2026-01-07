@@ -1,0 +1,74 @@
+/* Общий стиль для футера на белом фоне без переменных и миксинов */
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  &__columns {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 120px;
+    align-items: start;
+    text-align: left;
+  }
+}
+
+.footer__col {
+  min-width: 120px;
+
+  &__brand {
+    font-size: 28px;
+    font-weight: 800;
+    margin: 0 0 10px;
+  }
+  &__subtitle {
+    font-size: 12px;
+    line-height: 1.4;
+    color: #666;
+    min-width: 15vw;
+    margin: 0 0 15px;
+  }
+  &__title {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0 0 8px;
+  }
+  &__list {
+    opacity: 0.5;
+    cursor: pointer;
+    margin: 6px 0;
+    width: fit-content;
+  }
+  &__socials {
+    display: flex;
+    gap: 7px;
+    &-img {
+      height: 25px;
+      cursor: pointer;
+    }
+  }
+}
+
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #adadad;
+  padding: 15px 10px 20px 0;
+  margin-top: 18px;
+  flex-wrap: wrap;
+  &__credit {
+    font-size: 12px;
+    color: #888;
+  }
+  &__payments {
+    display: flex;
+    gap: 10px;
+    &-card {
+      height: 30px;
+      width: 45px;
+      object-fit: none;
+      cursor: pointer;
+    }
+  }
+}
