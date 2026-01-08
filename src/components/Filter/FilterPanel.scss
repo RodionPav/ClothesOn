@@ -1,0 +1,195 @@
+.filters {
+  width: 280px;
+  padding: 16px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  font-family: Arial, sans-serif;
+
+  &__section + &__section {
+    margin-top: 20px;
+  }
+
+  &__title {
+    margin: 0 0 12px;
+    font-size: 14px;
+    color: #333;
+    font-weight: 600;
+  }
+
+  &__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    & > .filters__item {
+      margin-bottom: 10px;
+
+      .filters__link {
+        background: transparent;
+        border: none;
+        padding: 8px 10px;
+        width: 100%;
+        text-align: left;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 14px;
+        color: #444;
+        transition: background 0.2s;
+
+        &:hover {
+          background: #f0f0f0;
+        }
+      }
+    }
+  }
+
+  &__price {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  &__price-label {
+    font-size: 12px;
+    color: #555;
+  }
+
+  &__slider {
+    flex: 1;
+    appearance: none;
+    height: 6px;
+    border-radius: 3px;
+    background: #ddd;
+    outline: none;
+  }
+
+  /* Простейшее стилизованное оформление ползунка под WebKit */
+  &__slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #111;
+    cursor: pointer;
+    margin-top: -6px;
+  }
+
+  &__slider::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #111;
+    border: none;
+    cursor: pointer;
+  }
+  .filters {
+    width: 280px;
+    padding: 16px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    font-family: Arial, sans-serif;
+
+    &__section + &__section {
+      margin-top: 20px;
+    }
+
+    &__title {
+      margin: 0 0 12px;
+      font-size: 14px;
+      color: #333;
+      font-weight: 600;
+    }
+
+    &__list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+
+      & > .filters__item {
+        margin-bottom: 10px;
+
+        .filters__link {
+          background: transparent;
+          border: none;
+          padding: 8px 10px;
+          width: 100%;
+          text-align: left;
+          border-radius: 6px;
+          cursor: pointer;
+          font-size: 14px;
+          color: #444;
+          transition: background 0.2s;
+
+          &:hover {
+            background: #f0f0f0;
+          }
+        }
+      }
+    }
+
+    &__price {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    &__price-label {
+      font-size: 12px;
+      color: #555;
+    }
+
+    &__slider {
+      flex: 1;
+      appearance: none;
+      height: 6px;
+      border-radius: 3px;
+      background: #ddd;
+      outline: none;
+    }
+
+    &__slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #111;
+      cursor: pointer;
+      margin-top: -6px;
+    }
+
+    &__slider::-moz-range-thumb {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #111;
+      border: none;
+      cursor: pointer;
+    }
+
+    &__apply {
+      margin-top: 16px;
+      display: flex;
+      justify-content: center;
+    }
+
+    &__apply-btn {
+      width: 100%;
+      max-width: 240px;
+      height: 48px;
+      border-radius: 28px;
+      border: none;
+      background: #000;
+      color: #fff;
+      font-weight: 600;
+      font-size: 14px; 
+      opacity: 0.9;
+    }
+
+    &__apply-btn:focus {
+      outline: 2px solid #333;
+      outline-offset: 2px;
+    }
+  }
+}

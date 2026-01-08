@@ -1,5 +1,5 @@
 import "./Header.scss";
-// import { Link } from "react-router-dom";
+import { Link } from "react-router-dom";
 // import { useSelector } from "react-redux";
 import loopIcon from "../../../public/home/loop.svg";
 import profileIcon from "../../../public/home/profile.svg";
@@ -13,10 +13,18 @@ function Header() {
         <a className="logo">SHOP.CO</a>
         <nav className="header__menu">
           <ul className="header__links__list">
-            <li className="header__links__list-item">Shop</li>
-            <li className="header__links__list-item">On Sale</li>
-            <li className="header__links__list-item">New Arrivals</li>
-            <li className="header__links__list-item">Brands</li>
+            <li className="header__links__list-item">
+              <Link to="/">Shop</Link>
+            </li>
+            <li className="header__links__list-item">
+              <Link to="/category">On Sale</Link>
+            </li>
+            <li className="header__links__list-item">
+              <Link to="/category">New Arrivals</Link>
+            </li>
+            <li className="header__links__list-item">
+              <Link to="/category">Brands</Link>
+            </li>
           </ul>
         </nav>
         <form className="search" aria-label="Search form" role="search">
@@ -32,7 +40,9 @@ function Header() {
         </form>
         <ul className="header__profile_list">
           <img src={profileIcon} className="header__profile_list-img" />
-          <img src={cartIcon} className="header__profile_list-img" />
+          <Link to="/cart">
+            <img src={cartIcon} className="header__profile_list-img" />
+          </Link>
         </ul>
       </div>
     </header>
