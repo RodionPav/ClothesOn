@@ -1,7 +1,7 @@
 .Advertisement {
   position: sticky;
   top: 0;
-  width: 100vw;
+  width: 100%;
   z-index: 1;
   overflow: hidden;
   transition: height 0.3s ease, opacity 0.32s ease;
@@ -12,7 +12,7 @@
     align-items: center;
     justify-content: center;
     background: #000;
-    height: 5vh;
+    height: 4vh;
     width: 100%;
     color: #ffffff;
     gap: 8px;
